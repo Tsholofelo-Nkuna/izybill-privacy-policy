@@ -13,6 +13,7 @@
             margin: 0;
             padding: 2rem 1rem;
         }
+
         .container {
             max-width: 800px;
             margin: 0 auto;
@@ -22,39 +23,47 @@
             box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
             border: 1px solid #e5e7eb;
         }
+
         header {
             border-bottom: 2px solid #1e40af;
             padding-bottom: 1.25rem;
             margin-bottom: 2rem;
         }
+
         h1 {
             color: #1e3a8a;
             font-size: 2rem;
             margin: 0 0 0.5rem 0;
         }
+
         .effective-date {
             color: #6b7280;
             font-size: 0.95rem;
             margin: 0;
         }
+
         h2 {
             color: #1e3a8a;
             font-size: 1.3rem;
             margin-top: 2rem;
             margin-bottom: 0.75rem;
         }
+
         p {
             margin-top: 0;
             margin-bottom: 1rem;
         }
+
         ul {
             margin-top: 0;
             margin-bottom: 1.25rem;
             padding-left: 1.5rem;
         }
+
         li {
             margin-bottom: 0.5rem;
         }
+
         .disclaimer {
             background-color: #eff6ff;
             border-left: 4px solid #2563eb;
@@ -64,21 +73,25 @@
             margin: 1.5rem 0;
             border-radius: 0 4px 4px 0;
         }
+
         .contact-box {
             background-color: #f3f4f6;
             padding: 1.25rem;
             border-radius: 6px;
             margin-top: 1rem;
         }
-        .contact-box ul {
-            margin-bottom: 0;
-            list-style-type: none;
-            padding-left: 0;
-        }
+
+            .contact-box ul {
+                margin-bottom: 0;
+                list-style-type: none;
+                padding-left: 0;
+            }
+
         @media (max-width: 600px) {
             .container {
                 padding: 1.5rem;
             }
+
             h1 {
                 font-size: 1.6rem;
             }
@@ -89,93 +102,82 @@
     <div class="container">
         <header>
             <h1>Privacy Policy for IzyBill</h1>
-            <p class="effective-date"><strong>Effective Date:</strong> December 1, 2026</p>
+            <p class="effective-date"><strong>Effective Date:</strong> December 4, 2026</p>
         </header>
 
         <section>
             <h2>1. Introduction</h2>
-            <p>Welcome to IzyBill ("we," "our," or "us"). We are committed to protecting the privacy and security of the personal and business information you entrust to us. This Privacy Policy explains how we collect, use, store, and safeguard your data when you use our invoicing and client management web application.</p>
+            <p>Welcome to IzyBill ("we," "our," or "us"). IzyBill is built on a <strong>local-first architecture</strong> designed to give you complete ownership and privacy over your business data. This Privacy Policy explains how information is handled when you use the IzyBill desktop application.</p>
             <div class="disclaimer">
                 <strong>Note:</strong> This policy is provided as a general template and does not constitute formal legal advice. Depending on your jurisdiction (such as South Africa's POPIA or the EU's GDPR), you may need to consult a legal professional to ensure full compliance.
             </div>
         </section>
 
         <section>
-            <h2>2. Information We Collect</h2>
-            <p>To provide our invoicing and record-keeping services, IzyBill collects and processes the following categories of information:</p>
+            <h2>2. Built-In Local Data Storage</h2>
+            <p>Unlike cloud-based billing applications, IzyBill operates completely offline using a self-contained SQLite storage engine bundled directly inside the application. It requires no external server connections or separate database installations—everything runs self-contained on your device. <strong>We do not collect, transmit, or store your business records on external servers.</strong></p>
+            <p>All records you create and manage within your local workspace remain strictly inside the application's local storage on your machine, including:</p>
             <ul>
-                <li><strong>Account Information:</strong> When you register and log in to IzyBill, we collect your email address (for user identification and account access) and authentication credentials.</li>
-                <li><strong>Client Information:</strong> You may input and store details about your clients, including company names, trading names, contact person names, email addresses, landline numbers, and mobile phone numbers.</li>
-                <li><strong>Product and Service Data:</strong> Information regarding the goods or services you offer, including item names, descriptions, unit prices, and quantities.</li>
-                <li><strong>Financial and Invoicing Records:</strong> Details generated through your use of the app, including invoice totals, paid amounts, outstanding balances, payment dates, due dates, and payment comments.</li>
+                <li><strong>Client Information:</strong> Company names, trading names, contact person names, email addresses, landline numbers, and mobile phone numbers.</li>
+                <li><strong>Product and Service Data:</strong> Item names, descriptions, unit prices, and quantities.</li>
+                <li><strong>Financial and Invoicing Records:</strong> Invoice totals, paid amounts, outstanding balances, payment dates, due dates, and payment comments.</li>
             </ul>
         </section>
 
         <section>
-            <h2>3. How We Use Your Information</h2>
-            <p>We use the information collected strictly to operate, maintain, and improve the IzyBill application. Specifically, we use your data to:</p>
+            <h2>3. How Your Data Is Used</h2>
+            <p>Because your data lives locally inside IzyBill's built-in application storage, it is processed exclusively on your machine to:</p>
             <ul>
-                <li>Authenticate your account and maintain your session.</li>
-                <li>Enable you to create, manage, filter, and track clients, products/services, invoices, and payment histories.</li>
-                <li>Generate downloadable invoice documents.</li>
-                <li>Provide customer support and troubleshoot technical issues.</li>
+                <li>Create, manage, filter, and track clients, products/services, invoices, and payment histories offline.</li>
+                <li>Generate local, downloadable invoice documents.</li>
             </ul>
-            <p>We do <strong>not</strong> sell, rent, or trade your account data or your clients' information to third parties for marketing purposes.</p>
+            <p>We have zero access to your local workspace and do <strong>not</strong> collect, sell, rent, or trade your business or client information.</p>
         </section>
 
         <section>
-            <h2>4. Cloud Storage and Data Security</h2>
-            <p>All records created within IzyBill—including client profiles, product catalogs, invoices, and payment logs—are transmitted to and stored on <strong>secured cloud storage servers</strong>.</p>
-            <p>We implement industry-standard technical and organizational security measures to protect your data against unauthorized access, alteration, disclosure, or destruction. These measures include:</p>
+            <h2>4. Data Security and Backups</h2>
+            <p>Because your records are stored locally on your machine within the application's bundled storage, the security, access control, and physical safety of your device are under your direct control.</p>
             <ul>
-                <li><strong>Encryption:</strong> Data is encrypted in transit (using HTTPS/TLS) between your browser and our cloud servers, as well as encrypted at rest within our cloud databases.</li>
-                <li><strong>Access Controls:</strong> Strict authentication protocols ensure that your business records are isolated and accessible only through your authorized account.</li>
+                <li><strong>Device Security:</strong> We recommend keeping your operating system updated, using strong device passwords, and enabling disk encryption (such as Windows BitLocker) to protect your local workspace against unauthorized physical or digital access.</li>
+                <li><strong>Backups:</strong> You maintain full portability and control over backing up your local application data to your preferred storage location. We do not maintain cloud backups of your records.</li>
             </ul>
-            <p>While we strive to use commercially acceptable means to protect your data, no method of electronic transmission or cloud storage is 100% secure, and we cannot guarantee absolute security.</p>
         </section>
 
         <section>
             <h2>5. Your Responsibilities Regarding Client Data</h2>
-            <p>Because IzyBill allows you to store personal and contact details of your clients (such as names, phone numbers, and email addresses), you act as the <strong>Data Controller</strong> (or Responsible Party) for your clients' information, while IzyBill acts as the <strong>Data Processor</strong> (or Operator). You are responsible for ensuring that you have the necessary permissions or legal basis to store and process your clients' personal information within the application.</p>
+            <p>Because IzyBill allows you to store personal and contact details of your clients on your machine, you act as the <strong>Data Controller</strong> (or Responsible Party) for your clients' information. You are responsible for ensuring that you have the necessary permissions or legal basis to store and process your clients' personal information under applicable privacy laws (such as POPIA or GDPR).</p>
         </section>
 
         <section>
             <h2>6. Data Retention and Deletion</h2>
-            <p>We retain your account and invoicing records in our secured cloud storage for as long as your account remains active or as needed to provide you with our services.</p>
+            <p>Your data remains on your machine for as long as you choose to keep it.</p>
             <ul>
-                <li>You may delete individual client records, products, invoices, or payment entries directly within the application interface at any time.</li>
-                <li>If you wish to permanently delete your entire account and all associated cloud records, please contact us using the details below.</li>
+                <li>You may edit or delete individual client records, products, invoices, or payment entries directly within the IzyBill application at any time.</li>
+                <li>Uninstalling the application or clearing its local application data from your device will permanently delete your records from that machine.</li>
             </ul>
         </section>
 
         <section>
-            <h2>7. Your Privacy Rights</h2>
-            <p>Depending on your location, you may have the right to:</p>
-            <ul>
-                <li>Access the personal data we hold about you.</li>
-                <li>Request the correction of inaccurate or incomplete data.</li>
-                <li>Request the deletion of your personal data from our cloud servers.</li>
-                <li>Export your data in a structured, commonly used format.</li>
-            </ul>
-        </section>
+            <h2>7. Third-Party Services &amp; Store Distribution</h2>
+            <p>IzyBill itself does not embed third-party advertising trackers or analytics SDKs that harvest your business records.</p>
+     
 
         <section>
             <h2>8. Changes to This Privacy Policy</h2>
-            <p>We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. Any updates will be posted on this page with a revised "Effective Date."</p>
+            <p>We may update this Privacy Policy from time to time as we introduce new features (such as optional user-controlled synchronization or backup engines in future releases). Any updates will be reflected by the "Effective Date" at the top of this page.</p>
         </section>
 
-         <section>
+        <section>
             <h2>9. Contact Us</h2>
-            <p>If you have any questions, concerns, or requests regarding this Privacy Policy or how your data is handled in our cloud storage, please contact us at:</p>
+            <p>If you have any questions or concerns about this Privacy Policy or how IzyBill handles data, please contact us:</p>
             <div class="contact-box">
                 <ul>
-                    <li><strong>Application Name:</strong> IzyBill</li>
-                    <li><strong>Contact Email:</strong> tgnkuna768@gmail.com</li>
-                    <li><strong>Developer Name:</strong> Tsholofelo Nkuna</li>
-                    <!--<li><strong>Address:</strong> [Insert Physical or Business Address, Optional]</li>-->
+                    <li><strong>Application:</strong> IzyBill</li>
+                    <li><strong>Email:</strong> tgnkuna768@gmail.com</li>
+                    <li><strong>Website:</strong>https://tsholofelo-nkuna.github.io/products/</li>
                 </ul>
             </div>
-        </section> 
+        </section>
     </div>
 </body>
 </html>
